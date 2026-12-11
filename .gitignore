@@ -1,0 +1,9 @@
+# هر کدام repo یا داده‌ی جدای خودشان را دارند
+/app/
+/hesabyar/
+/bot/
+/divar-dashboard/
+/MiladSeo/
+/fonts/
+.env
+*.log
